@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.flotilla.app-mergeDebugResources-49:/layout/activity_main.xml",
+        "source": "com.flotilla.app-main-52:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.flotilla.app-mergeDebugResources-49:/layout/activity_photo_preview.xml",
+        "source": "com.flotilla.app-main-52:/layout/activity_photo_preview.xml"
+    },
+    {
+        "merged": "com.flotilla.app-mergeDebugResources-49:/layout/activity_camera.xml",
+        "source": "com.flotilla.app-main-52:/layout/activity_camera.xml"
+    },
+    {
+        "merged": "com.flotilla.app-mergeDebugResources-49:/layout/activity_login.xml",
+        "source": "com.flotilla.app-main-52:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.flotilla.app-mergeDebugResources-49:/layout/activity_splash.xml",
+        "source": "com.flotilla.app-main-52:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.flotilla.app-mergeDebugResources-49:/layout/activity_history.xml",
+        "source": "com.flotilla.app-main-52:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.flotilla.app-mergeDebugResources-49:/layout/item_record.xml",
+        "source": "com.flotilla.app-main-52:/layout/item_record.xml"
+    }
+]

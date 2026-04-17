@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6F00</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="button_disabled">#BDBDBD</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="error_red">#C62828</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#42A5F5</color>
+    <color name="success_green">#2E7D32</color>
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="warning_orange">#E65100</color>
+    <string name="app_name">Flotilla AR</string>
+    <string name="gcm_defaultSenderId" translatable="false">519519113777</string>
+    <string name="google_api_key" translatable="false">AIzaSyBaOIy7I2J_-gLkFhlNIRzVLN50eCkI45o</string>
+    <string name="google_app_id" translatable="false">1:519519113777:android:aa8c4bbee7f15acb6cbb10</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBaOIy7I2J_-gLkFhlNIRzVLN50eCkI45o</string>
+    <string name="google_storage_bucket" translatable="false">flotillaar.firebasestorage.app</string>
+    <string name="project_id" translatable="false">flotillaar</string>
+    <style name="Theme.FlotillaApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+    </style>
+    <style name="Theme.FlotillaApp.Splash" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/primary_dark</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+    </style>
+</resources>

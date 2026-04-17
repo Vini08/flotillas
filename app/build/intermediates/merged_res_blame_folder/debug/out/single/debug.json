@@ -1,0 +1,158 @@
+[
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_spinner.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_spinner.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_history.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_button_outline.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_button_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\layout_activity_photo_preview.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\layout\\activity_photo_preview.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\layout_item_record.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\layout\\item_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_camera_guide.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_camera_guide.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\layout_activity_history.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_button_capture.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_button_capture.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_app_logo.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_app_logo.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_edittext.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_edittext.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_no_records.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_no_records.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_logo_flota_ar.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\logo_flota_ar.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_button_secondary.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_button_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_logo_flota.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\logo_flota.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.flotilla.app-merged_res-50:/drawable_logoflotas.png.flat",
+        "source": "com.flotilla.app-main-52:/drawable/logoflotas.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_photo_placeholder.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_photo_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_bg_button_primary.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\bg_button_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\layout_activity_camera.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\layout\\activity_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\drawable_ic_truck.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\drawable\\ic_truck.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-merged_res-50:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\vic_8\\.gradle\\daemon\\8.1\\com.flotilla.app-main-52:\\mipmap-xhdpi\\ic_launcher.png"
+    }
+]

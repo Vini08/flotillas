@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "519519113777",
+    "project_id": "flotillaar",
+    "storage_bucket": "flotillaar.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:519519113777:android:aa8c4bbee7f15acb6cbb10",
+        "android_client_info": {
+          "package_name": "com.flotilla.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaOIy7I2J_-gLkFhlNIRzVLN50eCkI45o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

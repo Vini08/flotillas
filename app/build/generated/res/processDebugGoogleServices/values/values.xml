@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">519519113777</string>
+    <string name="google_api_key" translatable="false">AIzaSyBaOIy7I2J_-gLkFhlNIRzVLN50eCkI45o</string>
+    <string name="google_app_id" translatable="false">1:519519113777:android:aa8c4bbee7f15acb6cbb10</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBaOIy7I2J_-gLkFhlNIRzVLN50eCkI45o</string>
+    <string name="google_storage_bucket" translatable="false">flotillaar.firebasestorage.app</string>
+    <string name="project_id" translatable="false">flotillaar</string>
+</resources>

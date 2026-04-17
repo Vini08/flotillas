@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.flotilla.app-mergeDebugResources-48:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\vic_8\\.gradle\\caches\\transforms-3\\be3b26af3c36987fa59e9ed77a2e236d\\transformed\\material-1.11.0\\res\\values-h320dp-port-v13\\values-h320dp-port-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "63",
+                        "endOffsets": "114"
+                    }
+                }
+            ]
+        }
+    ]
+}
